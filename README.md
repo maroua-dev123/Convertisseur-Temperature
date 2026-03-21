@@ -21,5 +21,4 @@ Ce projet est une application web qui permet de convertir les températures entr
 * HTML5
 * CSS3
 * JavaScript
-* JavaScript
 
