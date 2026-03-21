@@ -1,8 +1,25 @@
-# Mini-projet Web : Convertisseur de Temperature
-Ce projet consiste à créer un site web simple pour convertir les températures entre Celsius , Fahrenheit et Kelvin. C'est notre projet de fin de module pour le cours de Dévloppement Web (2025-2026).
-## Groupe : 
-_ Maroua Elmaataoui
-_ Assia Bouzroud
-_ Khadija Elhammad
-## Langages utilisés :
-Nous allons utiliser : HTML , CSS et JavaScript.
+# Convertisseur de Température
+
+## Description du Projet
+Ce projet est une application web qui permet de convertir les températures entre Celsius, Fahrenheit et Kelvin. Il a été réalisé dans le cadre du module de Développement Web (2025-2026).
+
+---
+
+## Membres du Groupe
+* Maroua Elmaataoui
+* Assia Bouzroud
+* Khadija Elhammad
+
+---
+
+## Encadré par :
+* M. Berka
+
+---
+
+## Technologies utilisées
+* HTML5
+* CSS3
+* JavaScript
+* JavaScript
+
