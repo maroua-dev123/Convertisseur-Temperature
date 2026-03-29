@@ -8,7 +8,7 @@ Ce projet est une application web qui permet de convertir les températures entr
 ## Membres du Groupe
 * Maroua Elmaataoui
 * Assia Bouzroud
-* Khadija Elhammad
+* Khadija El hamad
 
 ---
 
